@@ -12,7 +12,6 @@
   <a href="https://github.com/gutianheng/HiPR-RF">Code</a>
 </p>
 
-<p>面向无人机射频开集识别的层级预测式互反学习</p>
 
 </div>
 
@@ -22,7 +21,7 @@
 
 HiPR-RF is a hierarchical predictive reciprocal learning framework for open-set recognition of UAV radio-frequency signals. It combines semantic hierarchy, class-conditional latent prediction, and reciprocal geometry so that known classes can be classified while unfamiliar and near-unknown signals can be rejected.
 
-The public repository contains the reproducible source code, experiment configuration, data-split protocol, benchmark entry points, and evaluation definitions. Raw DroneRFa recordings, downloaded archives, caches, and generated run directories are excluded.
+The public repository contains the reproducible source code, experiment configuration, data-split protocol, benchmark entry points, and evaluation definitions. 
 
 An interactive explanation of the method is available on the [project page](https://peaceful-yeot-0a3d2f.netlify.app/).
 
@@ -55,7 +54,7 @@ The final public implementation follows the staged training protocol.
 2. Train the coarse and fine semantic branches.
 3. Train or load the raw I/Q JEPA Student, EMA Teacher, and Predictor.
 4. Calibrate structured prediction residuals and train the reciprocal geometry module.
-5. Joint fine-tuning is documented in the code, while its final checkpoint is excluded from the public release.
+5. Joint fine-tuning
 
 ## Repository structure
 
@@ -98,10 +97,6 @@ The public package contains:
 - Stage 1B hierarchical coarse/fine branches
 - Stage 2/3 raw I/Q JEPA
 - Stage 4 Gaussian residual and ARPL geometry
-
-The final Stage 5 joint-finetuning checkpoint is intentionally excluded from the public weight release.
-
-Each checkpoint is accompanied by its SHA-256 digest in the Hugging Face manifest.
 
 ## Reproduction
 
