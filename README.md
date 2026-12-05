@@ -31,7 +31,7 @@ The stage order is:
 
 ## Environment
 
-The completed run used Python 3.11, PyTorch 2.7.1 with CUDA 12.6, NumPy 2.4.6, h5py 3.16.0, scikit-learn 1.9.1, and SciPy 1.17.1. Install the project dependencies in an isolated environment and set `PYTHONPATH` to `src`.
+The completed run used Python 3.11, PyTorch 2.7.1 with CUDA 12.6, NumPy 2.4.6, h5py 3.16.0, scikit-learn 1.9.1, and SciPy 1.17.1. Install the project dependencies with `pip install -r requirements.txt` in an isolated environment and set `PYTHONPATH` to `src`.
 
 ## Reproducibility
 
