@@ -1,12 +1,7 @@
-# Stage checkpoint package
+# HiPR-RF staged checkpoints
 
-This directory is populated when the Hugging Face model repository is published.
+The public staged checkpoints for **HiPR-RF**, *Hierarchical Predictive Reciprocal Learning for UAV RF Open-Set Recognition*.
 
-Included checkpoints:
+See the [project repository](https://github.com/gutianheng/HiPR-RF) and the [project page](https://peaceful-yeot-0a3d2f.netlify.app/) for the method and reproduction protocol.
 
-- Stage 1A Open-RFNet Native contrastive encoder
-- Stage 1B coarse/fine semantic branches
-- Stage 2/3 Raw I/Q JEPA upstream
-- Stage 4 Gaussian compatibility and ARPL geometry
-
-The Stage 5 joint-finetuning checkpoint is intentionally excluded.
+The release includes Stage 1A, Stage 1B, Stage 2/3 JEPA, and Stage 4 geometry checkpoints. The final Stage 5 joint-finetuning checkpoint is intentionally excluded.
