@@ -1,0 +1,30 @@
+# Raw data and archives
+*.mat
+*.rar
+*.zip
+*.chunks
+raw/
+data/
+
+# Experiment runs and caches
+runs/
+**/__pycache__/
+*.pyc
+*.log
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Credentials and local environment
+.env
+*.token
+**/credentials*
+**/secrets*
+
+# Local datasets and generated outputs
+outputs/
+results/
+window-metadata/
